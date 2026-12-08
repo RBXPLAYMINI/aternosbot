@@ -7,6 +7,6 @@
     "start": "node index.js"
   },
   "dependencies": {
-    "bedrock-protocol": "^3.28.0"
+    "mineflayer": "^4.20.0"
   }
 }
