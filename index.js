@@ -1,5 +1,16 @@
+{
+  "name": "aternosbot",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "mineflayer": "^4.20.0"
+  }
+}
 const mineflayer = require('mineflayer');
-
 // 🛡️ Захист від падіння всього JS-процесу
 process.on('uncaughtException', (err) => {
   console.log('⚠️ Перехоплено внутрішню помилку:', err.message);
